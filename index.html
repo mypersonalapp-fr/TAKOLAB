@@ -73,10 +73,10 @@ main{padding-top:clamp(70px,10vh,84px)!important}main[hidden]{display:none!impor
 .dy small{color:var(--mut);font-size:.72rem;text-transform:capitalize}.dy b{font-size:1.15rem;font-weight:600}.dy i{width:6px;height:6px;border-radius:50%;background:transparent}.dy i.on{background:currentColor}
 .dy.td:not([aria-pressed="true"]){border-color:var(--ink)}.dy[aria-pressed="true"]{background:var(--acc);color:var(--onacc);border-color:var(--acc)}.dy[aria-pressed="true"] small{color:var(--onacc);opacity:.8}
 .sd,.sd2{margin:6px 0 0;color:var(--mut)}.sd2{margin:-12px 0 18px}
-.sgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.sc{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:10px;cursor:pointer;font:inherit;color:inherit;text-align:left;transition:border-color .15s,background .15s}.sc:hover{border-color:color-mix(in srgb,var(--ink) 35%,var(--line));background:var(--soft)}
-.sc.wide{grid-column:1/-1;flex-direction:row;align-items:center;gap:14px}.sc.wide .si{width:84px;flex:none}
-.si{aspect-ratio:1;border:2px dashed var(--line);border-radius:12px;display:grid;place-items:center;text-align:center;color:var(--mut);font-size:.74rem;padding:4px}.si svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.sgrid{display:grid;grid-template-columns:1fr;gap:8px}
+.sc{display:flex;flex-direction:row;align-items:center;gap:12px;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:10px;cursor:pointer;font:inherit;color:inherit;text-align:left;transition:border-color .15s,background .15s}.sc:hover{border-color:color-mix(in srgb,var(--ink) 35%,var(--line));background:var(--soft)}
+.sc.wide{grid-column:1/-1}
+.si{width:56px;height:56px;flex:none;border:2px dashed var(--line);border-radius:12px;display:grid;place-items:center;text-align:center;color:var(--mut);font-size:.55rem;line-height:1.1;padding:2px}.si svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 .sc .st b{display:block;font-size:1.05rem;font-weight:600}.sc .st small{color:var(--mut)}
 .form{border-top:1.5px solid var(--line);margin-top:22px;padding-top:18px}.form h2{margin:0 0 10px;font-size:1.1rem}
 .fl{display:block;margin:14px 0 4px;color:var(--mut);font-size:.9rem}.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
